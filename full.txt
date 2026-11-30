@@ -181,6 +181,7 @@
 @brysondech (Bryson DeChambeau) - Content Creator & Pro Golfer | @Crushers_GC
 @BuchananBen (Ben Buchanan) - Professor at Johns Hopkins SAIS. Former White House Special Advisor for AI. Author of four books on AI and cyber, including THE BITTER STRUGGLE, out Nov 10.
 @Budowich (Taylor Budowich) - Managing Partner, The Sovereign Advisors. Former Deputy White House Chief of Staff and Cabinet Secretary, @POTUS
+@build (Grok Build) - Coding agent for building ambitious software
 @buitengebieden (Buitengebieden) - The positive side of X 🐾 Viral animals & nature, plus AI, tech & science. Launch partner for AI & tech brands. Sander 🇳🇱 DM or buitengebieden@gmail.com
 @BurnhamDC (James Burnham) - Doing legal things @SpaceXSI and @X. Board of Directors @presidiosf. Former @WhiteHouse @TheJusticeDept and @DOGE.
 @byersblake (Blake Byers) - Cofounder @Newlimit to extend our lifespans. Investor in early stage founders — 10 IPOs and counting. @Stanford bioengineering PhD.
@@ -255,7 +256,6 @@
 @cstanley (Christopher Stanley) - {title: "Security Engineering", company: 〚"@SpaceX", "@X", “@xAI”〛, education: "M.S Computer Science // Cyber Security"}
 @cthagod (Charlamagne Tha God) - 
 @culturaltutor (The Cultural Tutor) - You can't step in the same river once. Paperback OUT NOW ↓
-@cursor_ai (Cursor) - Coding agent for building ambitious software
 @cyb3rgam3r420 (Gamer) - 
 @cybertruck (Cybertruck) - 📐
 @CyrilRamaphosa (Cyril Ramaphosa 🇿🇦) - President of the African National Congress. President of the Republic of South Africa. Chair of the African Union 2020.
@@ -346,7 +346,7 @@
 @DoWCTO (Department of War CTO) - The official account for the Office of the Under Secretary of War for Research and Engineering ⚙️🇺🇸
 @DOWResponse (DOW Rapid Response) - Welcome to the Official Rapid Response Account of the Department of War.
 @Drake (Drizzy) - Partner @stake Casino and Sportsbook. https://t.co/5A9fT5TLuX https://t.co/a3CtEQrKTT
-@DrewPavlou (Drew Pavlou 🇦🇺🇺🇸🇫🇷🇺🇦🇹🇼) - He/him o algo. Western civilisation enjoyer. Patriot. Adventurer. Anti-communist counter-revolutionary. Survived CCP kidnap plot. FREE TIBET.
+@DrewPavlou (Drew Pavlou 🇦🇺🇺🇸🇫🇷🇺🇦🇹🇼) - Western civilization enjoyer. Patriot. Adventurer. Anti-communist counter-revolutionary. Sensible moderate. Survived CCP kidnap plot. FREE TIBET.
 @DrJBhattacharya (Jay Bhattacharya) - Emeritus Professor Stanford School of Medicine. MD, PhD. NIH Director. All my posts represent my views alone.
 @DrJimFan (Jim Fan) - NVIDIA Director of Robotics & Distinguished Scientist 💚💚💚. Co-Lead of GEAR lab. Solving Physical AGI, one motor at a time. Stanford Ph.D.
 @DrKnowItAll16 (DrKnowItAll) - YouTube channel on Tesla, AI etc. UGA professor. CEO of https://t.co/Kq9SjojMIz. AI Bootloader. Call me John. Industrial leads https://t.co/5XMcapeHKH
@@ -480,7 +480,7 @@
 @GRRMspeaking (George RR Martin) - New blog at https://t.co/7bmMBZobTM
 @Grummz (Grummz) - Kun-Zhi Engine. Firefall, Em-8ER, OG WoW Team Lead. Diablo 2 Producer, Starcraft. AI Engine/Game Builder.
 @GuntherEagleman (Gunther Eagleman™) - David J. Freeman | Political Commentator | Commentary, Opinion & Satire | Host of the Double Eagleman Podcast
-@GuyDealership (Car Dealership Guy) - The voice of auto retail | news, intelligence & industry insight | Ask any dealership question: https://t.co/11wTi2LnyN
+@GuyDealership (Car Dealership Guy) - The voice of auto retail | news, intelligence & industry insight | Ask any dealership question: https://t.co/nPsZPolXcv
 @GWR (Guinness World Records) - Guinness World Records, Guinness World Records Football Edition and Guinness World Records Gamer's Edition are all available now. BE PART OF IT.
 @Gwynne_Shotwell (Gwynne Shotwell) - President and COO @SpaceX
 @HamdanMohammed (Hamdan bin Mohammed) - 
@@ -647,7 +647,7 @@
 @khloekardashian (Khloé) - Khloé in Wonder Land https://t.co/fioUchC4Tf
 @KiddPoteet (Kidd Poteet) - Polaris Dawn - Astronaut 🚀🧑🏻‍🚀 | Retired USAF Lt Col | Combat Warrior | Thunderbird #4 Pilot | Professional Speaker
 @KidRock (KidRock) - American singer-songwriter, rapper, musician, and record producer
-@kilocode (Kilo (acq. by Anaconda)) - Kilo is the all-in-one agentic engineering platform. 5M+ Kilo Coders. Open source since day one!
+@kilocode (Kilo by Anaconda) - Kilo is the all-in-one agentic engineering platform. 5M+ Kilo Coders. Open source since day one!
 @kimbal (𝙺𝚒𝚖𝚋𝚊𝚕 𝙼𝚞𝚜𝚔 🤠) - Joy To The World
 @KimKardashian (Kim Kardashian) - @SKIMS
 @Kling_ai (Kling AI) - Join KLING AI Community💫 Discord:https://t.co/kUVSFwBlEu TikTok:https://t.co/J7oMx5kPxn IG:https://t.co/DDAKgGvLqh
@@ -1149,7 +1149,7 @@
 @SpaceDavenport (Christian Davenport) - Now @ASU, @airandspace Author of ROCKET DREAMS: https://t.co/VQ0QhAeCvI and THE SPACE BARONS https://t.co/FdNP63PKMk
 @SpaceForceCSO (General Douglas A. Schiess) - Official account of the @USSpaceForce’s Chief of Space Operations. Reposts, likes, follows ≠ endorsement.
 @Space_Station (International Space Station) - NASA's page for the latest mission and science updates from the International Space Station.
-@SpaceXAIMemphis (SpaceXAI Memphis) - 
+@SpaceXAIMemphis (SpaceXSI Mid-South) - 
 @SpaceXSI (SpaceX Super Intelligence) - 
 @SpaceX (SpaceX) - SpaceX designs, manufactures and launches the world’s most advanced rockets and spacecraft
 @SpeakerMcCarthy (Kevin McCarthy) - 55th Speaker of the House
