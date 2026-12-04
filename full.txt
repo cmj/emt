@@ -181,11 +181,11 @@
 @brysondech (Bryson DeChambeau) - Content Creator & Pro Golfer | @Crushers_GC
 @BuchananBen (Ben Buchanan) - Professor at Johns Hopkins SAIS. Former White House Special Advisor for AI. Author of four books on AI and cyber, including THE BITTER STRUGGLE, out Nov 10.
 @Budowich (Taylor Budowich) - Managing Partner, The Sovereign Advisors. Former Deputy White House Chief of Staff and Cabinet Secretary, @POTUS
-@build (Grok Build) - Coding agent for building ambitious software
+@build (Grok Build) - Coding agent for ambitious software
 @buitengebieden (Buitengebieden) - The positive side of X 🐾 Viral animals & nature, plus AI, tech & science. Launch partner for AI & tech brands. Sander 🇳🇱 DM or buitengebieden@gmail.com
 @BurnhamDC (James Burnham) - Doing legal things @SpaceXSI and @X. Board of Directors @presidiosf. Former @WhiteHouse @TheJusticeDept and @DOGE.
 @byersblake (Blake Byers) - Cofounder @Newlimit to extend our lifespans. Investor in early stage founders — 10 IPOs and counting. @Stanford bioengineering PhD.
-@ByteEcosystem (Byte) - Independent reporting and analysis on AI, startups, space, and frontier technology. Sign up for the newsletter: https://t.co/H7BvEdiwmT.
+@ByteEcosystem (Byte) - Independent reporting and analysis on AI, startups, space, and frontier technology. Sign up for the newsletter: https://t.co/H7BvEdj4cr.
 @Caitlyn_Jenner (Caitlyn Jenner) - Olympian. FOX Contributor. Fairness First PAC. Public Speaker. NYT Best Seller. Crypto Fan. Father. mgmt: Sophia@CaitlynJenner.com
 @CallSignCourage (Call Sign Courage) - Documentary "Call Sign Courage" is the story of Lt Col Matt Lohmeier, who stood up against cultural Marxism in the military. Streaming presented by @Heritage
 @cambridgemike (Mike) - VP Eng at @juicebox_work 👨🏻‍💻 previously eng lead at @x 🏔 happiest outside
@@ -528,7 +528,7 @@
 @ibab (Igor Babuschkin) - CEO & Co-Founder @river_ai_inc. Previously @xAI, Research & Engineering
 @ICannot_Enough (James Stephenson) - @ElonMusk and I own Tesla (along with several other people).
 @ICEgov (U.S. Immigration and Customs Enforcement) - Protects America through criminal investigations and by enforcing immigration law to preserve national security and public safety. https://t.co/rDI2IeFofc
-@icreatelife (Kris Kashtanova) - Building supportive community Principal Creative Evangelist @Adobe
+@icreatelife (Kris Kashtanova) - Principal Creative Evangelist @Adobe
 @ID_AA_Carmack (John Carmack) - AGI at Keen Technologies, former CTO Oculus VR, Founder Id Software and Armadillo Aerospace
 @IDF (Israel Defense Forces) - Official IDF X account. We post real-time information and updates from the field.
 @IfindRetards (Retard Finder) - I find retards and their posts on X.
@@ -607,7 +607,7 @@
 @johnschulman2 (John Schulman) - @thinkymachines. Interested in reinforcement learning, alignment, birds, jazz music
 @JohnStossel (John Stossel) - To make sure you get our NEW video each week, sign up for video alerts here: https://t.co/tgSZwHuqq7
 @johnternus (John Ternus) -  CEO
-@JonasBadalic (Jonas) - eng at @spacexsi, working on @xmoney and @x. Prev @sentry, @spectodev (acquired), and @algolia. Profiling, flamegraphs, design systems and sugar rockets
+@JonasBadalic (Jonas) - eng at @spacexsi, prev @sentry, @spectodev (acquired). Profiling, flamegraphs, design systems. Avid trash talker.
 @JonathanRoss321 (Jonathan Ross) - Double the World's AI Compute Chief Software Architect @ Nvidia, Founder of Groq, Creator of the LPU & Google's TPU
 @jondotvio (Jon Vio) - Multi-planetary Identity Designer® ⚫️ 3D artist.
 @JonErlichman (Jon Erlichman) - Co-founder, @tickertakeshow & host of @investedhq After Hours. @bnnbloomberg contributor jonerlichman@viralnationtalent.com
@@ -763,7 +763,7 @@
 @MELANIATRUMP (MELANIA TRUMP) - The official profile for Melania Trump
 @MelBrooks (Mel Brooks) - Writer, Director, Actor, Producer and failed Dairy Farmer.
 @merettm (Jakub Pachocki) - OpenAI
-@m_goes_distance (Mgoes (bio/acc 🤖💉)) - Seeding Humanity 2.0 | Investor https://t.co/fCubX86SOV | Memes sometimes | Behind-the-scenes in subs 👇
+@m_goes_distance (Mgoes (bio/acc 🤖💉)) - Seeding Humanity 2.0 | Investor https://t.co/fCubX86SOV | Memes sometimes
 @MichaelDell (Michael Dell 🇺🇸) - Husband, Father, Grandfather, Brother, Founder, Chairman and CEO Dell Technologies Grateful 🇺🇸 #PlayNiceButWin https://t.co/3JiGiLPSc4
 @michaelgwaltz (Ambassador Mike Waltz) - 32nd U.S. Ambassador to the UN; Fmr NSA; Fmr FL Congressman; Colonel (ret); U.S. Army Green Beret; Author “Hard Truths”; Fmr CEO; Proud Husband & Father 🇺🇸
 @michaelmalice (Michael Malice) - Author: Dear Reader, The New Right, Anarchist Handbook, Unwanted, The White Pill Host "YOUR WELCOME" Subject: Ego & Hubris by Harvey Pekar He/Him ⚑
@@ -864,7 +864,7 @@
 @notch (notch) - Currently working on Levers and Chests, a dungeon crawler roguelike roguelite.
 @Not_the_Bee (Not the Bee) - What a time to 🐝 alive.
 @NotTomBrown (Tom Brown) - Co-founder and Chief Compute Officer @AnthropicAI
-@NRO_gov (NRO) - Official X account of the National Reconnaissance Office—Innovative Overhead Intelligence Systems for National Security. Follows/RTs are not endorsements.
+@NRO_gov (NRO) - From the vantage point of space, our satellite systems see, hear, and sense threats around the world, providing critical information for U.S. national security.
 @ns123abc (NIK) - non technical member of technical staff
 @NTSB_Newsroom (NTSB Newsroom) - NTSB_Newsroom is the official account of NTSB Media Relations, providing timely and official information about newsworthy NTSB activities.
 @NVIDIAAIInfra (NVIDIA AI Infrastructure) - AI factories for the era of AI reasoning.
@@ -1047,6 +1047,7 @@
 @Sajwani (🇦🇪 HGS) - Hassan Ghulam Sajwani-Emirati, tech, business, CT, RPs not endorsements الله، وطن، ثم رئيس الدولة Patriot. Personal account not related to Hussain Sajwani Damac
 @Sam_Acqua (Sam Acquaviva) - now @ spacexai, ex-cursor, after thought, cocosci @ mit
 @sama (Sam Altman) - The mission of OpenAI is to ensure that AGI benefits all of humanity
+@Sam_McCandlish (Sam McCandlish) - Responsible Scaling Officer / Co-Founder @AnthropicAI
 @sampullara (Sam Pullara) - vc/cto at shv, coder, ex-founder, labs: https://t.co/U4A2vyTxCu https://t.co/fcOVRChxl9 https://t.co/cUHSpfz4bo https://t.co/dogjho3Ef4 https://t.co/2SDLTiKm1A apps: https://t.co/mwx1rqQX7t
 @samteller (Sam Teller) - partner @thrivecapital / fmr @spacex @tesla @boringcompany @neuralink @valorep @launchpadla
 @Santi_ABASCAL (Santiago Abascal 🇪🇸) - Presidente de VOX. Presidente de PATRIOTS. Diputado nacional.
