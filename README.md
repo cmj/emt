@@ -1,4 +1,4 @@
 # emt
 Elon Musk following Tracker.
 
-https://github.com/cmj/emt/blob/4ce101459631ac16ee68c134722f6e582cbd0e72/friends.diff#L1-L50
+https://github.com/cmj/emt/blob/564ead5810108853080abc13bac8c5aa72242196/friends.diff#L1-L50
