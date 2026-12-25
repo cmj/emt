@@ -67,6 +67,7 @@
 @anammostarac (Ana Mostarac) - 
 @Anc_Aesthetics (Aesthetica) - Artist | Aesthetics | History - In the Arena
 @Andercot (Andrew Côté) - engineering physicist, writes about deep tech, physics, energy, sci fi and whatever - produces @deeptechweek
+@andrewgwils (Andrew Gordon Wilson) - Research Lead @perplexity_ai. Professor of machine learning at NYU Courant. Program Chair at ICML 2027.
 @andrewrbell (Andrew Bell) - 
 @andrewrsorkin (Andrew Ross Sorkin) - @NYTimes Columnist/Editor & @SquawkCNBC Co-Anchor. Author, “1929” + “Too Big To Fail”. Founder, @DealBook. CoCreator, BILLIONS @Showtime. Proud Dad.
 @AndrewYNg (Andrew Ng) - Co-Founder of Coursera; Stanford CS adjunct faculty. Former head of Baidu AI Group/Google Brain. #ai #machinelearning, #deeplearning #MOOCs
@@ -105,7 +106,7 @@
 @ashleevance (Ashlee Vance) - Writing at https://t.co/m6EtO60SiY and host of the Core Memory podcast. 2X NYT best-seller. Filmmaker @HBO (Wild, Wild Space) + @Netflix (Don't Die).
 @Asmongold (Zack) - He/Him Professional Neckbeard--Daily streams on https://t.co/BqNJkRLiQd and https://t.co/WHdqUUTWRc https://t.co/MUlaccUpUt
 @AsraNomani (Asra Nomani) - SrEd Investigations @FoxNews Digital • Fmr WSJ • WOKE ARMY • @DPearlProject • Fmr Georgetown prof • Signal: asranomani.01 • asra.nomani@fox.com 332-298-3475
-@astro_jannicke (Jannicke Mikkelsen) - FRAM2 Vehicle Commander. Specialized in film production in polar environments.
+@astro_jannicke (Jannicke Mikkelsen) - FRAM2 Vehicle Commander.
 @astro_Pettit (Don Pettit) - NASA Astronaut. Photographer. Scientist. Inventor.
 @Astro_Soichi (NOGUCHI, Soichi 野口　聡一（公式）) - Astronaut/Professor/Actor/Song Writer. Space Shuttle+Soyuz+SpaceX. Guinness World Records. 東京大学特任教授、立命館大学学長特別補佐、月９ドラマ出演。 講演申込はteam.nogu.＠gmail.com
 @AstroVicGlover (Victor Glover) - Executive Advisor @CalPoly, retired @USNavy Captain, & former @NASA Astronaut. Lived @Space_Station, Piloted Crew-1 & Artemis II to the moon & back - for All!
@@ -155,7 +156,7 @@
 @billmaher (Bill Maher) - The Official Bill Maher Twitter
 @BillMelugin_ (Bill Melugin) - Congressional correspondent for @foxnews in DC. 4x EMMY winner, 3x Edward R. Murrow winner, 4x RTNA Golden Mike winner. @Cronkite_ASU grad & SoCal native.
 @BillyM2k (Shibetoshi Nakamoto) - the dumbass who made dogecoin | https://t.co/z7tOjWFNe4
-@billyuchenlin (Bill Yuchen Lin) - Training Grok for @build & @bot @SpaceX @xAI since Grok 2
+@billyuchenlin (Bill Yuchen Lin) - Training Grok for @build & @bot at @SpaceX's @xAI
 @bindureddy (Bindu Reddy) - CEO of @abacusai - a powerful AI Agent and SuperComputer - Build your company on Abacus AI, ex-AWS & Google
 @BIZPACReview (BPR) - The truth doesn’t just set you free. It keeps you free. Read real news during this historic time.
 @BlairBrandt (Blair Brandt) - Florida Man. Real Estate Developer. Entertainment Entrepreneur. Former TV Personality. Animal (🐶) Welfare Advocate.
@@ -483,7 +484,7 @@
 @GRRMspeaking (George RR Martin) - New blog at https://t.co/7bmMBZobTM
 @Grummz (Grummz) - Kun-Zhi Engine. Firefall, Em-8ER, OG WoW Team Lead. Diablo 2 Producer, Starcraft. AI Engine/Game Builder.
 @GuntherEagleman (Gunther Eagleman™) - David J. Freeman | Political Commentator | Commentary, Opinion & Satire | Host of the Double Eagleman Podcast
-@GuyDealership (Car Dealership Guy) - The voice of auto retail | news, scoops & industry insight | Ask any dealership question: https://t.co/nPsZPolXcv
+@GuyDealership (Car Dealership Guy) - The voice of auto retail | car business news, scoops & industry insight |
 @GWR (Guinness World Records) - Guinness World Records, Guinness World Records Football Edition and Guinness World Records Gamer's Edition are all available now. BE PART OF IT.
 @Gwynne_Shotwell (Gwynne Shotwell) - President and COO @SpaceX
 @HamdanMohammed (Hamdan bin Mohammed) - 
@@ -1239,7 +1240,7 @@
 @TeslaSI (Tesla Super Intelligence) - 
 @Tesla (Tesla) - Electric vehicles, giant batteries & solar, SI & robotics
 @Tesmanian_com (Tesmanian.com) - Tesla, SpaceX, Elon Musk and related News+Info.
-@tetsuoai (tetsuo) - Decades of C and assembly. Building @a_g_e_n_c, the framework and marketplace for SI agent swarms. Grok nerd. https://t.co/ursRJQWUSA https://t.co/59HNLDwQxE
+@tetsuoai (tetsuo) - Decades of C and assembly. Building @a_g_e_n_c, the framework and marketplace for SI agent swarms. Grok nerd. https://t.co/ursRJQWn32 https://t.co/59HNLDwiI6
 @TexasLindsay (TexasLindsay™) - JMFF Fellow | Free Speech Cognoscente | See Highlights Tab for #TwitterFiles Coverage | Auburn University Alum | War Eagle 🦅🇺🇸
 @thackerpd (Paul D. Thacker) - Journalist; Former Investigator U.S. Senate; Former Safra Ethics Center, Harvard.
 @thatsKAIZEN (Kaizen D. Asiedu) - Clear Thinker. Harvard ‘12, Emmy Winner. Oops, made ya think 🧠
@@ -1333,7 +1334,7 @@
 @unlimited_ls (Unlimited L's) - Source For Political News, Crimes And Social Injustice🇺🇸 - I Bring You The News, For The Views🫡
 @unusual_whales (unusual_whales) - API Free trial: https://t.co/FMKNJWISEL Discord: https://t.co/0xJ9e0Zr98 Market news, trading tools Real-time option flow, screeners, GEX Custom alerts & more NFA
 @UpdatingOnRome (Daily Roman Updates) - Original Roman history memes & takes Voted Man of the Year 476 AD | Powered by @rainbetcom Monthly newsletter - https://t.co/ofvKsL4VEd
-@UpOnlyMemes (MONERA 💹🧲) - 
+@UpOnlyMemes (Up Only 🚀) - Going up in my SpaceX rocket 🚀
 @USAEdMartin (U.S. Attorney Ed Martin) - Official account of former U.S. Attorney for the District of Columbia Edward Martin. This account is no longer active.
 @usairforce (U.S. Air Force) - Official U.S. Air Force X: The appearance of hyperlinks does not = endorsement. Comment moderation & endorsement disclaimer: https://t.co/ueEIVwJZNh
 @USAmbEU (Ambassador Andrew Puzder) - Official account of the U.S. Ambassador to the European Union, Andrew Puzder.
