@@ -408,6 +408,7 @@
 @ESYudkowsky (Eliezer Yudkowsky ⏹️) - The original AI alignment person. Understanding the reasons it's difficult since 2003. This is my serious low-volume account. Follow @allTheYud for the rest.
 @Etched (Etched) - Frontier Inference Clusters
 @EthanHe_42 (Ethan He) - AI researcher (ex-xAI NVIDIA)
+@EthanReidMorro (Ethan Reid) - @SpaceXSI @TeslaSI. prev: built @moondreamai (acq. @primeintellect)
 @EuropaClipper (ARCHIVED - NASA Europa Clipper) - NASA's Europa Clipper mission is on its way to find out if the conditions are right for life on Jupiter's icy moon Europa. Follow @NASASolarSystem for updates.
 @europa (Europa.com) - Europa News is an independent news aggregator focused on Western politics, culture & identity.
 @EvaFox (Eva Fo𝕏 🦊 Claudius Nero's Legion) - Blogger covering SpaceX & Tesla
@@ -721,7 +722,7 @@
 @LumaLabsAI (Luma) - Creative Agents That Make You Prolific. Try Luma → https://t.co/UA4zpCzgLT
 @lynnmartin (Lynn Martin) - President of @NYSE. Chair, @ICEDataServices. Proud mom. Techie by trade and quant at heart.
 @MachinePix (MachinePix) - Amazing feats of engineering. Tweeted by @kane and https://t.co/c2bRClqVy5.
-@maciekmikula (Maciej Mikuła) - Training Recipe & Infra @SpaceXSI ex-Engineer @GoogleDeepMind: Gemini, Gemini Diffusion, AlphaCode, Waymo.
+@maciekmikula (Maciej Mikuła) - Leading Training, Recipe & Infra @SpaceXSI ex-Engineer @GoogleDeepMind: Gemini, Gemini Diffusion, AlphaCode, Waymo.
 @maddow (Rachel Maddow) - I see political people...r (Retweets do not imply endorsement.)
 @magicsilicon (Pushkar Ranade) - Silicon technologist. I write about the evolution of the semiconductor industry in the next wave of computing.
 @makro_ai (Makro) - 
@@ -1434,7 +1435,7 @@
 @ZelenskyyUa (Volodymyr Zelenskyy / Володимир Зеленський) - President of Ukraine / Президент України
 @zeliu_ (Ze Liu) - @xAI (Grok Video Gen, Grok Vision, Grok Voice Mode, Grok3). ICCV 21 Marr Prize.
 @zephyr_z9 (Zephyr) - AI & Chips | Not Investment Advice | DYOD
-@zhu_hanqing666 (Hanqing Zhu) - RL Science & RL Bigrun @xai | 🧑‍🍼 Grok 4.5, 4.6 prev. @UTAustin @GoogleDeepMind @AIatMeta Theory-driven ML, efficient in practice Views my own
+@zhu_hanqing666 (Hanqing Zhu) - Once RL Science & RL Bigrun @xai | 🧑‍🍼 Grok 4.5, 4.6 prev. @UTAustin @GoogleDeepMind @AIatMeta Theory-driven ML, efficient in practice Views my own
 @ZiaYusufUK (Zia Yusuf) - Shadow Home Secretary, Reform UK 🇬🇧
 @ziggyfro (Daniel Frohlich) - Love life, laughs, family, space, rockets, gadgets, things that fly, technology, metric system, good food, purple, dad jokes. USC / SpaceX / Boring. mIRC:X-Fly
 @ZubyMusic (ZUBY:) - Rapper. Author. Public Speaker. Coach. Host @ZubyPodcast | Subscribe: https://t.co/JlStZ5m15G
